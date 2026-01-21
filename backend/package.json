@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Smart Medical System with Arduino Unoq",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Arduino",
+    "UnoQ",
+    "Qualcomm"
+  ],
+  "author": "Ankit K Singha",
+  "license": "ISC"
+}
